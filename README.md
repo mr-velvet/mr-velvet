@@ -30,6 +30,10 @@ A career of building systems that had to work under load:
 - Data engineering at **Abril**: migrated its sites from Microsoft FAST to an open-source search stack (Solr, Lucene, Nutch, Hadoop).
 - Big Data instructor at **Semantix**. Earlier engineering roles at IBM, Tata Consultancy Services, Prodesp and Real Media. Software Engineering specialization at **ITA**.
 
+## Open work
+
+- [`night-shift`](https://github.com/mr-velvet/night-shift): long-running agent work that survives the session. A Claude Code plugin.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/emmanuel-de-castro-ab512b11) · [did.lu](https://did.lu)
